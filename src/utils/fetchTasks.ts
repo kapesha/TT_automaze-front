@@ -9,7 +9,7 @@ if (!BASE_URL) {
 }
 
 const apiClient = axios.create({
-  baseURL: `${BASE_URL}/tasks`,
+  baseURL: `${BASE_URL}tasks`,
   timeout: 5000,
 });
 
