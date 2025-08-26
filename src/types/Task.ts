@@ -6,9 +6,8 @@ export type Task = {
   priority: number;
   category: string;
   dateToFinish: Date;
-}
+};
 
 export type TaskUpdate = Partial<Task>;
 
-export type TaskCreate = Omit<Task, "id" | "status">;
-
+export type TaskCreate = Omit<Task, 'id' | 'status'>;
