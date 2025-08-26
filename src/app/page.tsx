@@ -1,4 +1,5 @@
 'use client';
+
 import { SingleTask } from '@/components/SingleTask';
 import { useEffect, useState } from 'react';
 import { Task, TaskUpdate } from '@/types/Task';
